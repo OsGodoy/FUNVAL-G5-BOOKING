@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <title>LIBROS</title>
+</head>
+<body class="w-full xl:h-screen flex flex-col items-center justify-center">
+    <header class="h-12 sm:h-14 xl:h-[6%] w-full bg-purple-900 flex items-center justify-center">
+        <section class="pl-5 md:pl-0 h-full w-[95%] xl:w-[80%] flex items-center justify-evenly sm:gap-4">
+            <div class="h-full w-[60%] md:w-[20%] flex items-center justify-center">
+                <img class="size-50" src="/img/kinglogo-01.svg" alt="">
+            </div>
+            <section class="BUSQUEDA h-10 hidden sm:flex sm:w-[70%] md:w-[35%] xl:w-[25%] items-center justify-center">
+                <div class="px-2 py-1 bg-white rounded-full h-full w-full flex items-center justify-between">
+                    <input class="outline-none focus:ring-0" type="search" placeholder="¿Qué buscas?">
+                    <img class="size-8" src="/img/lupa-01.svg" alt="">
+                </div>
+            </section>
+            <div class="md:hidden h-[80%] w-[10%] relative left-1 sm:left-3 flex items-center justify-center">
+                <img class="size-8" src="/img/userking-01.svg" alt="">
+            </div>
+            <div class="md:hidden w-[20%] flex items-center justify-center">
+                <svg class="text-white size-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </div>
+            <nav class="hidden text-white h-[90%] w-[40%] md:flex items-center justify-center">
+                <ul class="text-xs lg:text-sm w-full flex items-center justify-evenly">
+                    <li>HOME</li>
+                    <li>COMICS</li>
+                    <li>MANGAS</li>
+                    <li>AUDIOLIBROS</li>
+                    <li class="text-yellow-500 font-semibold">LOGIN</li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+    <main class="w-full xl:w-[80%] xl:h-[90%] flex flex-col items-center justify-center p-2 gap-2 sm:px-4">
+        <div class="CHAT z-100 md:hidden fixed h-full w-full flex items-center justify-center left-[40%] top-[35%]">
+            <img class="size-20" src="/img/chat-01.svg" alt="">
+        </div>
+        <article class="z-10 w-full flex flex-col justify-center gap-2 md:pb-0 md:w-[84%]">
+            <section class="BUSQUEDA sm:hidden w-full flex items-center justify-center">
+            <div class="w-full">
+                <div class="px-2 py-1 border-2 border-gray-400 rounded-full w-full flex items-center justify-between">
+                    <input class="outline-none focus:ring-0" type="search" placeholder="¿Qué buscas?">
+                    <img class="size-8" src="/img/lupa-01.svg" alt="">
+                </div>
+            </div>
+            </section>
+        </article>
+        <div class="flex flex-col md:flex-row xl:h-[60%] xl:w-full items-center gap-2 md:gap-2">
+        <section class="md:h-100 xl:h-[100%] w-full md:w-60 lg:w-40">
+            <aside class="h-15 md:h-full p-2 bg-purple-700/60 rounded-md w-full text-white font-medium">
+            <ul class="text-xs h-[100%] grid grid-cols-3 grid-rows-2 md:flex md:flex-col md:items-center md:justify-around place-items-center">
+                <li>AVENTURA</li>
+                <li>MISTERIO</li>
+                <li>ROMANCE</li>
+                <li>TERROR</li>
+                <li>SCI-FI</li>
+                <li>INFANTIL</li>
+            </ul>
+            </aside>
+        </section>
+        <article class="w-full h-full">
+            <section class="HERO p-4 bg-[url(/img/rey.jpg)] bg-cover rounded-md bg-top h-82 w-full md:h-100 lg:h-100 xl:h-full flex flex-col justify-between lg:flex-row">
+                <div class="h-[50%]">
+                    <h1 class="text-white font-bold text-sm md:text-2xl text-shadow-sm text-shadow-black">
+                        THE HERO SECTION
+                    </h1>
+                </div>
+                <div class="text-black text-xs sm:text-sm bg-white/60 rounded-md md:h-[20%] lg:w-[15%] h-[35%] lg:h-[100%] px-1 lg:px-2 lg:text-xs flex items-center justify-center text-center">
+                    <p class="break-words">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quammet, accusantium tenetur incidunt similique ut, facilis, sed eos quia quasi asperiores. Et itaque consectetur doloremque voluptate temporibus?</p>
+                </div>
+            </section>
+        </article>
+        </div>
+        <section class="CARDS sm:w-full lg:h-85 xl:w-full flex items-center justify-center">
+            <div class="rounded-xl gap-2 flex flex-col items-center justify-between sm:grid sm:grid-cols-3 sm:grid-rows-2 lg:flex-row lg:h-full xl:w-full">
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/milla-01-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row lg:w-[100%] items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/pet-01-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row lg:w-[100%] items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/resplandor-01-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row lg:w-[100%] items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/full-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row lg:w-[100%] items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/ippo-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+                <article class="md:bg-yellow-500 md:py-2 lg:px-3 rounded-md h-23 sm:h-full w-full sm:w-[100%] flex sm:flex-col lg:flex-row lg:w-[100%] items-center justify-center gap-2">
+                    <img class="md:bg-white border-2 p-2 border-yellow-500 rounded-md size-23 sm:size-32" src="/img/note-01.png" alt="">
+                    <p class="lg:bg-none lg:text-xs text-xs sm:text-sm md:text-base h-full flex items-center justify-center bg-yellow-500 p-2 rounded-sm lg:h-[95%]">Lorem i fuga unde. Dolor odio, illum, aspernatur maxime ea saepe, esse eveniet quos quaerat perferendis voluptatum corrupti?</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-purple-900 text-white h-10 xl:h-[4%] w-full text-xs flex items-center justify-evenly">
+        <div class="w-[70%] md:w-[90%] flex items-center justify-evenly md:justify-around xl:justify-evenly">
+            <div class="flex items-center justify-center w-[50%] md:w-[15%]">©2025-BOOKING</div>
+            <div class="w-[15%] hidden md:flex md:items-center md:justify-center ">CONTÁCTANOS</div>
+            <div class="w-[50%] md:w-[15%] flex items-center justify-center gap-4">
+                <img class="size-5" src="/img/face-01.svg" alt="">
+                <img class="size-5" src="/img/insta-01.svg" alt="">
+                <img class="size-5" src="/img/spoti-01.svg" alt="">
+            </div>
+        </div>
+    </footer>    
+</body>
+</html>
